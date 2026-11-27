@@ -214,7 +214,14 @@ MPS=\frac{\Delta S}{\Delta Y}=1-b=1-MPC.
 
 In our example, income rises from 100 to 120. Consumption rises from 100 to 110, so saving rises from 0 to 10. Thus \(MPC=10/20=0.5\) and \(MPS=10/20=0.5\).
 
-The **average propensity to consume** asks a different question: what share of *total* income is consumed? At \(Y=120\), \(APC=C/Y=110/120\approx0.917\), while the MPC remains 0.5.
+The **average propensity to consume (APC)** asks a different question: what share of *total* income is consumed?
+
+\[
+APC=\frac{C}{Y}=\frac{110}{120}\approx0.917
+\quad\text{at }Y=120.
+\]
+
+The **MPC** concerns *additional* income. In this example, it remains \(0.5\).
 
 ## Saving function
 
