@@ -494,6 +494,8 @@ r=(1+i)\frac{P_t}{P_{t+1}}-1
  =\frac{1+i}{1+\pi}-1.
 \]
 
+This is the **Fisher equation**, and equivalently the nominal rate is \(1+i=(1+r)(1+\pi)\).
+
 For the £1,000 loan on the previous slide, \(i=10\%\) and \(\pi=6\%\):
 
 \[
