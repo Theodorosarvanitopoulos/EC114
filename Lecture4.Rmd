@@ -104,7 +104,9 @@ Case, Fair, and Oster, *Principles of Macroeconomics*, Chapter 7.
 
 ## Inflation and the price level
 
-**Inflation** is a sustained increase in the general price level. Individual prices can rise or fall while the overall index increases. A one-off increase in an index raises the price level; continuing inflation requires further increases.
+**Inflation** is a sustained increase in the general price level. 
+
+Individual prices can rise or fall while the overall index increases. A one-off increase in an index raises the price level; continuing inflation requires further increases.
 
 \[
 \pi_t=\frac{P_t-P_{t-1}}{P_{t-1}}\times100.
@@ -141,97 +143,87 @@ The basket costs \((175-100)/100\times100=75\%\) more than in 2018. This is the 
 
 :::
 
+## Price measures {.compact}
+
+Different indices track different prices, so they need not report the same inflation rate.
+
+::: incremental
+
+| Measure | What it measures |
+|---|---|
+| **CPI** | A consumer basket, including imports; excludes mortgage interest payments and Council Tax. |
+| **RPI (Retail Prices Index)** | An older UK consumer index; includes those housing costs and uses different coverage and methods. |
+| **GDP deflator** | Prices implicit in domestically produced final output, including investment goods, government services, and exports. |
+| **PPI (Producer Price Index)** | Prices producers receive at stages of production; may signal pressures before consumer prices change. |
+
+CPI is a fixed-weight index while the GDP deflator reflects the changing mix of domestic output. 
+
+Due to fixed weights, CPI does not account for substitution effect.
+
+If consumers switch away from high-priced goods, fixed CPI weights miss that switch and tend to <strong>overstate rate of inflation</strong>.
+
+:::
+
 ## Weighted averages
 
-Weights determine how much each price change contributes to the index.
+Not every price change has the same effect on a price index. Each item is weighted by its **share of spending in the basket**.
 
-In the original fruit basket, four apples cost £4 and two bananas cost £4. Each accounts for **half the £8 expenditure**, despite the different quantities.
-
-Apples double in price; bananas rise by 50%. Weighting these changes by their initial spending shares gives:
-
-\[
-P_t^L=100\left[0.5\left(\frac21\right)+0.5\left(\frac32\right)\right]=175.
-\]
+In our original basket, four apples cost £4, and two bananas cost £4. Each fruit therefore receives a **50% weight**, although we buy different quantities.
 
 ::: incremental
 
-More generally, \(s_{j0}\) is item \(j\)'s share of base-period spending:
+| Item | Share of basket spending | Price change | Contribution |
+|---|---:|---:|---:|
+| Apples | 50% | +100% | +50 percentage points |
+| Bananas | 50% | +50% | +25 percentage points |
 
-\[
-s_{j0}=\frac{p_{j0}q_{j0}}{\sum_k p_{k0}q_{k0}},\qquad
-P_t^L=100\sum_j s_{j0}\frac{p_{jt}}{p_{j0}}.
-\]
+The weighted price increase is **75%**. With the base-year index set to 100, the new index is **175**.
 
-Here \(p\) denotes price, \(q\) quantity, \(0\) the base period, and \(t\) the current period. Spending shares sum to one.
-
-:::
-
-## Choosing the basket
-
-Keep the same prices. The original basket has **four apples and two bananas**; the current basket has **two apples and four bananas**.
-
-| Index | Basket held fixed | Calculation |
-|---|---|---|
-| Laspeyres | Original | \(P^L=100\frac{2(4)+3(2)}{1(4)+2(2)}=175\) |
-| Paasche | Current | \(P^P=100\frac{2(2)+3(4)}{1(2)+2(4)}=160\) |
-| Fisher | Combines both | \(P^F=\sqrt{175\times160}\approx167.33\) |
-
-::: incremental
-
-Apples became relatively dearer. Switching towards bananas reduces the weight on apples. Laspeyres can overstate the cost-of-living increase; Paasche can understate it.
-
-Fisher takes the **geometric mean** of the two indices and requires both baskets. UK consumer indices update weights and link periods over time.
+The **number of items** does not set their weights; their **share of basket expenditure** does.
 
 :::
 
-## Comparing price measures
-
-| Measure | What it covers |
-|---|---|
-| CPI | Consumer goods and services, including imported consumption |
-| CPIH | CPI plus owner-occupiers' housing costs and council tax |
-| RPI | Older UK retail-price measure with different coverage and formulae |
-| GDP deflator | Domestically produced final output, including investment and exports |
-| PPI | Prices of inputs bought or outputs sold by producers |
-
-The GDP deflator excludes imports directly. A rise in imported consumer prices can therefore affect CPI differently from the GDP deflator.
 
 ## Measurement and inflation costs
 
 ### Measurement
 
-Substitution, changing quality, and new goods complicate comparisons. Different households face different spending patterns and inflation experiences.
+Product improvements, new goods, and changes in what consumers buy make price comparisons over time harder.
+
+Different households face different spending patterns and inflation experiences.
 
 ### Economic consequences
 
-Unexpected inflation redistributes purchasing power between borrowers and lenders on fixed nominal contracts. Inflation can also obscure relative-price signals and increase the costs of changing prices and managing money balances.
+Inflation redistributes purchasing power between borrowers and lenders on fixed nominal contracts. 
 
-An increase in all nominal incomes alongside prices differs from a price rise with fixed nominal income.
+Inflation can also obscure relative-price signals. It harder to plan spending and requires firms to update their prices more often.
+
+An increase in all nominal incomes alongside an increase in prices differs from an increase in prices with fixed nominal income.
 
 ## Labour-market status
 
-**Employment:** people who work, including those temporarily away from a job. Underemployed people have jobs but want, and are available for, more hours; they count as employed.
+**Employed:** did at least one hour of paid work in the survey week, did unpaid family work, or had a job but was temporarily away.
 
-**Unemployment:** people without work who have actively sought work in the previous four weeks and are available to start within two weeks. The definition also covers certain people waiting to start an arranged job.
+**Unemployed:** without a job, actively sought work in the last four weeks, and available to start within two weeks. This includes those due to start an arranged job within two weeks.
 
-**Inactivity:** people who meet neither definition. Discouraged workers who want work but have stopped searching generally fall here.
+**Economically inactive:** neither employed nor unemployed, for example, someone who has stopped looking for work.
 
-A student, retiree, or hospital patient is classified by work, search, and availability. Temporary illness does not automatically end employment.
+A student, retiree, or hospital patient can be employed, unemployed, or inactive. Status depends on work, search, and availability, rather than the person's label. 
 
-**Survey coverage is separate:** the Labour Force Survey includes private households, NHS accommodation, and student halls, but excludes most other communal establishments. Exclusion from the survey does not mean a person is economically inactive.
-
-<p class="source">Source: <a href="https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/methodologies/aguidetolabourmarketstatistics">ONS, A guide to labour market statistics</a> (definitions and survey coverage).</p>
+Someone temporarily away from a job because of illness may still count as employed.
 
 ## Population and the labour force
 
-For UK statistics, distinguish **people aged 16+** from the **16–64** age band used for headline employment and inactivity rates. People who are neither employed nor unemployed are inactive; some students, retirees, carers, and people with long-term illness fall into this group.
+UK headline employment and inactivity rates use **ages 16–64**.
 
 ```{r population-tree, results='asis'}
 build('population',c('','People aged 16+ divide into inactive and economically active','Underemployment remains within employment; discouraged workers generally count as inactive'),function(s){
  par(mar=c(.2,.2,.2,.2));plot.new();plot.window(c(0,12),c(0,6))
  text(4,5.6,'Population',font=2,cex=1.4,col=blue)
  segments(c(4,4),c(5.2,5.2),c(1.7,7),c(4.3,4.3),col=blue,lwd=2)
- text(1.7,3.95,'Under 16',cex=1.15);text(7,3.95,'People aged 16+',font=2,cex=1.15)
+ text(1.7,3.95,'Under 16 or institutionalised',cex=1.02)
+ text(1.7,3.5,'(for example, prison or hospital)',cex=.78,col=grey)
+ text(7,3.95,'People aged 16+',font=2,cex=1.15)
  if(s>=2){segments(c(7,7),c(3.55,3.55),c(4.6,9.3),c(2.7,2.7),col=teal,lwd=2)
  text(4.6,2.4,'Economically inactive',col=grey,font=2)
  text(4.6,1.95,'Neither employed nor unemployed',cex=.8,col=grey)
@@ -239,8 +231,6 @@ build('population',c('','People aged 16+ divide into inactive and economically a
  text(9.3,2.4,'Labour force',col=teal,font=2)}
  if(s>=3){segments(c(9.3,9.3),c(2.0,2.0),c(7.8,10.8),c(.95,.95),col=orange,lwd=2)
  text(7.8,.6,'Unemployed',col=orange,font=2);text(10.8,.6,'Employed',col=teal,font=2)}
- text(10.2,5.55,'Most communal residents: not surveyed',cex=.95,col=grey)
- text(10.2,5.15,'NHS housing and student halls: surveyed',cex=.95,col=grey)
 })
 ```
 
@@ -267,25 +257,28 @@ Changes in levels are **thousands of people**; changes in rates are **percentage
 
 ## Labour-market rates
 
-Let \(E\) be employed people, \(U\) unemployed people, and \(N\) the population in the chosen age band. The labour force is \(LF=E+U\).
-
-*Illustration:* \(N=1{,}000\), \(E=700\), \(U=50\), and 250 people are inactive, so \(LF=750\).
-
-| Rate | Formula | Example |
-|---|---|---|
-| Unemployment, \(u\) | \(100U/LF\) | \(100(50/750)=6.67\%\) |
-| Labour force participation, \(LFPR\) | \(100LF/N\) | \(100(750/1000)=75\%\) |
-| Employment-to-population, \(EPR\) | \(100E/N\) | \(100(700/1000)=70\%\) |
+Let \(E\) be employed people, \(U\) unemployed people, and \(N\) the population in the relevant age group. The **labour force** is \(LF=E+U\).
 
 ::: incremental
 
-If 10 unemployed people stop searching, \(u=100(40/740)=5.41\%\).
+**Unemployment rate:** of those in the labour force, what share is unemployed?
+\[
+u=100\frac{U}{LF}.
+\]
 
-Employment stays at 700: the fall in unemployment reflects people leaving the labour force.
+**Labour force participation rate:** of the working age population, what share is working or looking for work?
+\[
+LFPR=100\frac{LF}{N}.
+\]
+
+**Employment-to-population ratio:** of the working age population, what share is employed?
+\[
+EPR=100\frac{E}{N}.
+\]
 
 :::
 
-*Use consistent age bands:* ONS headline unemployment uses 16+; employment and inactivity rates use 16–64.
+*Age groups differ across UK headline rates:* unemployment uses ages 16+, while employment and inactivity use ages 16–64.
 
 ## Types of unemployment
 
@@ -298,9 +291,11 @@ Employment stays at 700: the fall in unemployment reflects people leaving the la
 
 The natural rate is commonly introduced as frictional plus structural unemployment. 
 
-**Full employment does not mean zero unemployment.** Institutions and matching conditions can change the natural rate over time.
 
-## The firm's hiring decision
+
+## Labour market
+
+A firm's hiring decision.
 
 The model assumes a competitive firm, price-taking in output and factor markets, with capital fixed for the hiring decision.
 
@@ -317,9 +312,7 @@ The model assumes a competitive firm, price-taking in output and factor markets,
 \quad\Rightarrow\quad MPL=\frac WP=w.
 \]
 
-The **value** of marginal output equals the nominal wage: \(P\,MPL=W\). 
-
-Equivalently, marginal output equals the real wage: \(MPL=w\).
+So, the marginal product of labour equals the real wage: \(MPL=w\).
 
 :::
 
@@ -393,21 +386,21 @@ The net effect depends on preferences. In the following example, the substitutio
 Each worker supplies \(h=10w\) hours at real wage \(w\). For ten identical workers, **add hours at the same wage**: \(L^S=10h=100w\).
 
 ```{r aggregate, results='asis'}
-build('aggregate',c('At w = 1, one worker supplies 10 hours','A higher wage moves the individual along the curve to 15 hours','Ten workers supply ten times as many hours at each wage','At w = 1, add ten lots of 10 hours to obtain 100 hours'),function(s){
+build('aggregate',c('At w = 1, one worker supplies 10 hours','A higher wage moves the individual along the curve to 15 hours','Add the hours supplied by all ten workers at each wage','At w = 1, each worker supplies 10 hours, so total supply is 100 hours'),function(s){
  par(mfrow=c(1,2),mar=c(3.5,4.2,1.6,1),cex=1.05)
  axes(24,2.2,'Individual hours, h'); lines(c(0,22),c(0,2.2),lwd=3,col=teal)
  title('One worker',cex.main=1,col.main=blue); point(10,1,'A',teal)
  if(s>=2){point(15,1.5,'B',orange);arrows(10.7,1.07,14.3,1.43,length=.1,lwd=2,col=orange)}
  if(s>=3){
   axes(160,2.2,'Total hours, L');supply();title('Ten workers',cex.main=1,col.main=blue)
-  if(s>=4){point(100,1,col=teal);text(108,1.22,'10 x 10 hours',col=teal,adj=.5)}
+  if(s>=4){point(100,1,col=teal);text(108,1.22,'Total: 100 hours',col=teal,adj=.5)}
  } else {plot.new();text(.5,.5,'Next: add hours across workers',col=grey,cex=1)}
 })
 ```
 
 ## Labour-supply shifts
 
-Migration, labour-force participation, non-labour income, and taxes can shift supply. Their effects depend on preferences and circumstances.
+Migration, labour-force participation, wealth, and taxes can shift supply. Their effects depend on preferences and circumstances.
 
 Here an increase in the number of otherwise identical workers changes \(L^S=100w\) to \(L^S=140w\).
 
@@ -448,55 +441,65 @@ build('wage-floor',c('','A binding wage floor is set at 1.25','Firms demand 51.2
 
 | Mechanism | Why wages may remain above clearing levels |
 |---|---|
-| Wage floors | A legal minimum constrains downward adjustment |
-| Collective bargaining | Negotiated wages reflect worker and employer bargaining |
-| Efficiency wages | Higher pay may reduce turnover, improve recruitment, or discourage shirking |
-| Contracts and adjustment | Wages may adjust slowly after a fall in labour demand |
+| Minimum wage | The legal minimum may keep pay above the wage at which labour supply equals labour demand |
+| Collective bargaining | Unions and employers agree wages through negotiation |
+| Efficiency wages | A firm may offer higher pay to attract workers and reduce turnover |
+| Contracts | Agreed wages may take time to change when labour demand falls |
 
-- An efficiency wage can be a profitable choice if higher pay improves productivity. 
-- The wage-floor diagram assumes competition; employment effects can differ under other market structures. 
-- Its gap is in labour units, and converting it to unemployed people requires fixed hours per worker.
+The wage-floor diagram assumes a competitive labour market. Its predicted employment effect depends on that assumption.
 
 ## Job search and matching
 
-Even with flexible wages, workers and jobs take time to match because skills, locations, and information differ.
+Even when wages can adjust, finding a suitable job takes time.
 
-- **Frictional unemployment:** people search between jobs, so vacancies and unemployment coexist.
-- **Structural unemployment:** changing industries or locations require retraining or relocation.
+- **Frictional unemployment:** someone leaving a job searches for a suitable vacancy. Workers and vacancies can exist at the same time because finding a match takes time.
+- **Structural unemployment:** jobs decline in an industry, so workers may need new skills or to move. For example, a former coal worker may need to retrain.
 
-In the next Keynesian block, lower spending reduces production and hiring. This provides the link to **cyclical unemployment**.
+If spending falls, firms may produce less and employ fewer workers. This is **cyclical unemployment**, which we will examine in the Keynesian model.
 
 ## Nominal interest rates
 
-The nominal rate measures the premium in money over a specified period:
+The **nominal interest rate** is the premium a borrower pays for using a lender's funds over a specified period, measured in money.
 
 \[
-i=\frac{\text{repayment}-\text{principal}}{\text{principal}}.
+i=\frac{\text{nominal repayment}-\text{nominal loan}}{\text{nominal loan}}.
 \]
 
-For a £1,000 one-year loan repaid as £1,100:
+**Example:** nominal loan = £1,000; nominal repayment after one year = £1,100.
 \[
 i=\frac{1100-1000}{1000}=0.10=10\%.
 \]
 
-The borrower pays 10% more pounds. Whether those pounds buy 10% more goods depends on inflation over the same year.
+The borrower repays 10% more pounds than they borrowed. To find the return in **purchasing power**, we must also consider inflation.
 
 ## Real interest and purchasing power
 
-A £1,000 loan at nominal interest \(i=10\%\) returns £1,100. With inflation \(\pi=6\%\), that repayment buys \(1100/1.06=£1,037.74\) at today's prices.
+The **real interest rate** is the premium from lending, or the cost of borrowing over a specified period, measured in money and adjusting for the nominal rate for inflation.
+
+Let \(N\) be the nominal loan, \(i\) the nominal interest rate, and \(P_t\) and \(P_{t+1}\) the price levels when the loan is made and repaid. Divide each money amount by its price level:
 
 ::: incremental
 
 \[
-1+r=\frac{1+i}{1+\pi},\qquad
-r=\frac{1+i}{1+\pi}-1=\frac{i-\pi}{1+\pi}.
+r=
+\frac{\overbrace{N(1+i)/P_{t+1}}^{\text{real repayment}}
+      -\overbrace{N/P_t}^{\text{real loan}}}
+     {N/P_t}.
 \]
+
+Cancel \(N\). Since \(1+\pi=P_{t+1}/P_t\), where \(\pi\) is inflation:
 
 \[
-r=\frac{0.10-0.06}{1.06}=0.0377\approx3.77\%.
+r=(1+i)\frac{P_t}{P_{t+1}}-1
+ =\frac{1+i}{1+\pi}-1.
 \]
 
-The **real interest rate**, \(r\), measures the gain in purchasing power. For modest rates, \(r\approx i-\pi=4\%\) is a useful approximation. Enter rates as decimals in the exact formula.
+For the £1,000 loan on the previous slide, \(i=10\%\) and \(\pi=6\%\):
+
+\[
+r=\frac{1.10}{1.06}-1=0.0377=3.77\%.
+\]
+
 
 :::
 
@@ -510,7 +513,12 @@ After the year ends, actual inflation determines the realised real return. Unexp
 
 ## Loanable funds
 
-Savers supply funds; households, firms, and governments borrow. A higher real interest rate can encourage saving and discourage investment, under the assumptions illustrated.
+**Where does the interest rate come from?** In this simple model, it is determined where the supply of savings meets the demand for borrowing.
+
+- **Supply:** savers provide funds, for example, through bank deposits.
+- **Demand:** firms borrow to invest, households to pay for education, and governments to fund public spending.
+
+The graph shows the **real interest rate** at which the amount supplied equals the amount demanded.
 
 ```{r loans, results='asis'}
 build('loans',c('','','The intersection determines the equilibrium real interest rate'),function(s){
